@@ -22,15 +22,15 @@ When developing OxyEngine and all its components, we adhere to two basic princip
 
 ### Flexibility
 
-Many modern game engines are tightly tied to a specific architecture, for example, Entity-Component-System. This allows to solve some important architectural problems, but also creates new obstacles, which often lead to breaking other principles and resorting to crutches. In OxyEngine, you can use exactly what you need to resort to using only the necessary modules and tools. For example, if you have enough OxyPlayground and Python capabilities, you do not need to use OxyEngine in full volume and learn C#.
+Many modern game engines are tightly tied to a specific architecture, for example, Entity-Component-System. This allows to solve some important architectural problems, but also creates new obstacles, which often lead to breaking other principles and resorting to crutches. In OxyEngine, you can use exactly what you need. For example, if you have enough OxyPlayground and Python capabilities, you do not need to use OxyEngine in full size and learn C#.
 
 ### Scalability
 
-By scalability means the ability to make a simple mini-game more complex without experiencing technical difficulties. In addition, you can easily extend the functionality by connecting additional services (in development).
+Scalability means the ability to make a simple mini-game more complex without experiencing technical difficulties. In addition, you can easily extend the functionality by connecting additional services `(in development)`.
 
-## Composition OxyEngine
+## What's inside OxyEngine
 
-OxyEngine consists of several components that you can use to develop different tasks:
+OxyEngine consists of several components that you can use to develop:
 - **OxyEngine**: the engine itself, designed as a .NET library. It contains absolutely all basic modules for development, such as working with graphics, sound, physics and other basic modules. Python scripting, as well as other services are rendered separately.
 - **OxyEngine.Python**: Python frontend for scripting. Allows you to run scripts in Python.
 - **OxyPlayground**: This is a sandbox, created primarily for rapid prototyping, as well as for easy acquaintance with the basics of the engine without anything extra. It supports all OxyEngine functionality, however it supports only Python scripting.
