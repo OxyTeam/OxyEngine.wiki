@@ -2,7 +2,7 @@
 
 ---
 
-### Wiki pages in development.
+### Wiki pages in development. All articles are actual for engine version 0.2+
 
 ---
 
