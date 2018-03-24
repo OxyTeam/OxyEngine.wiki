@@ -1,47 +1,47 @@
-**OxyEngine** - это кроссплатформенный open-source игровой движок, ориентированный на 2D разработку. 
+**OxyEngine** is a cross-platform open-source game engine, focused on 2D development.
 
-## О движке
+##Features
 
-Движок ориентирован на самые разнообразные игровые платформы:
+The engine is aimed at a wide variety of gaming platforms:
 - Windows, MacOS X, Linux
-- Android _(в разработке)_
-- iOS _(в разработке)_
-- PlayStation 4 _(в перспективе)_
-- XBox One _(в перспективе)_
+- Android `(in development)`
+- iOS `(in development)`
+- PlayStation 4 `(in future)`
+- XBox One `(in future)`
 
-Он включает в себя такие важные элементы, как:
-- Отрисовку текстур, спрайтов, графических примитивов, текста
-- Проигрывания звуков, музыки, поддержка популярных аудиоформатов
-- Поддержку разнообразного пользовательского ввода: клавиатуры, мышки, геймпада _(мобильный и сенсорный ввод в разработке)_
-- Физическую подсистему и разрешение коллизий _(в разработке)_
-- Готовый к использованию сетевой модуль _(в разработке)_
+It includes such important elements as:
+- Drawing textures, sprites, graphic primitives, text
+- Playing sounds, music, support for popular audio formats
+- Support for a variety of user input: keyboard, mouse, gamepad `(mobile and touch input in development)`
+- Physical subsystem and resolution of collisions `(in development)`
+- Ready-to-use network module `(in development)`
 
-## Философия 
+## Philosophy
 
-При разработке OxyEngine и всех его компонентов мы придерживаемся 2 основных принципов: **масштабируемость** и **гибкость**.
+When developing OxyEngine and all its components, we adhere to two basic principles: **Scalability** and ** Flexibility **.
 
-### Гибкость
+### Flexibility
 
-Многие современные игровые движки жестко завязаны на определенной архитектуре, например Entity-Component-System. Это позволяет решить некоторые важные архитектурные проблемы, но и создает новые преграды, заставляющие часто ломать другие принципы и прибегать к костылям. В OxyEngine вы можете использовать именно то, что вам нужно прибегая к помощи только необходимых модулей и средств. Например, если вам достаточно возможностей OxyPlayground и языка Python, вам не нужно использовать OxyEngine в полном обьеме и изучать C#.
+Many modern game engines are tightly tied to a specific architecture, for example, Entity-Component-System. This allows to solve some important architectural problems, but also creates new obstacles, which often lead to breaking other principles and resorting to crutches. In OxyEngine, you can use exactly what you need to resort to using only the necessary modules and tools. For example, if you have enough OxyPlayground and Python capabilities, you do not need to use OxyEngine in full volume and learn C #.
 
-### Масштабируемость
+### Scalability
 
-Под масштабируемостью подразумевается возможность сделать из простой миниигры более сложную, не испытывая технических трудностей. Кроме того, вы легко можете расширить функционал подключив дополнительные сервисы (в разработке).
+By scalability means the ability to make a simple mini-game more complex without experiencing technical difficulties. In addition, you can easily extend the functionality by connecting additional services (in development).
 
-## Состав OxyEngine
+## Composition OxyEngine
 
-OxyEngine состоит из нескольких компонентов, которые можно использовать для разработке разных задач:
-- **OxyEngine**: сам движок, оформлен в виде .NET библиотеки. Содержит абсолютно все базовые модули для разработки, такие как работа с графикой, звуком, физика и прочие основные модули. Скриптинг Python, а также другие сервисы вынесены отдельно.
-- **OxyEngine.Python**: Python фронтенд для скриптинга. Позволяет выполнять скрипты на Python.
-- **OxyPlayground**: это песочница, созданная, в первую очередь, для быстрого прототипирования, а также для удобного знакомства с основами движка без ничего лишнего. Он поддерживает весь функционал OxyEngine, однако поддерживает только Python скриптинг.
-- **OxyEditor _(в разработке)_**: Unity-подобный визуальный редактор, который позволяет очень удобно оптимизировать процессы разработки, автоматизируя и упрощая такие рутинные задачи, как сборка проекта, компиляция контента, визуальный редактор сцен, объектов, шейдеров, локализаций, полная настройка паблишинга и проекта в целом.
+OxyEngine consists of several components that you can use to develop different tasks:
+- ** OxyEngine **: the engine itself, designed as a .NET library. It contains absolutely all basic modules for development, such as working with graphics, sound, physics and other basic modules. Python scripting, as well as other services are rendered separately.
+- ** OxyEngine.Python **: Python frontend for scripting. Allows you to run scripts in Python.
+- ** OxyPlayground **: This is a sandbox, created primarily for rapid prototyping, as well as for easy acquaintance with the basics of the engine without anything extra. It supports all OxyEngine functionality, however it supports only Python scripting.
+- ** OxyEditor _ (in development) _ **: Unity-like visual editor that allows very convenient optimization of development processes, automating and simplifying such routine tasks as project assembly, content compilation, visual editor of scenes, objects, shaders, localizations , complete customization of the publishers and the project as a whole.
 
 ## MonoGame
 
-OxyEngine базируется на MonoGame, это значит что вы также можете использовать всю мощь MonoGame при написании кода, подключив соответствующие namespace. Если вам не хватает какого то функционала в OxyEngine, но он присутствует в MonoGame, пожалуйста, сообщите нам :)
+OxyEngine is based on MonoGame, which means that you can also use the full power of MonoGame when writing code by connecting the appropriate namespace. If you do not have enough functionality in OxyEngine, but it is present in MonoGame, please let us know :)
 
-Подробнее вы можете узнать на **[официальном сайте MonoGame](http://monogame.net)**.
+More details you can find on ** [MonoGame official website] (http://monogame.net) **.
 
-## У вас остались вопросы?
+## Do you have any more questions?
 
-Тогда **[свяжитесь с нами](mailto:andrewrublyov99@gmail.com)**, мы обязательно на них ответим!
+Then ** [contact us] (mailto: andrewrublyov99@gmail.com) **, we will definitely answer them!
