@@ -1,6 +1,6 @@
 **OxyPlayground** - простой споосб начать прототипировать или разрабатывать игры на OxyEngine, а также самый простой способ в обучении API движка, так как он не содержит ничего лишнего, что могло бы затруднить понимание основ.
 
-**[Исходный код урока](https://github.com/OxyTeam/WIki/tree/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Sources)**
+**[Исходный код урока](https://github.com/OxyTeam/WIki/raw/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Sources)**
 
 ## Создание нового проекта
 
@@ -42,7 +42,7 @@ _**Совет**: Вы также можете указать относител�
 
 Если вы все сделали правильно то увидите примерно такое окно:
 
-![Окно с запущеным пустым проектом](https://github.com/OxyTeam/WIki/tree/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/1.png)
+![Окно с запущеным пустым проектом](https://github.com/OxyTeam/Wiki/raw/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/1.png)
 
 Если все же ничего не произошло, попробуйте запустить из-под Mono в режиме отладки:
 
@@ -74,7 +74,7 @@ OxyEngine базируется на MonoGame и использует форма�
 
 Если никаких ошибок не последовало, вы увидите следующее:
 
-![MonoGame Pipeline](https://github.com/OxyTeam/WIki/tree/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/2.png)
+![MonoGame Pipeline](https://github.com/OxyTeam/WIki/raw/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/2.png)
 
 Весь контент во всех уроках будет содержаться в папке Content, поэтому давайте ее создадим. 
 
@@ -93,7 +93,7 @@ ProjectFolder
 
 Теперь нужно добавить эту картинку в MonoGame Pipeline. Для этого нажмите правой кнопкой по Content в левой части окна и выберете "Add/Existing item..." и укажите вашу картинку. В итоге окно будет выглядеть следующим образом:
 
-![MonoGame Pipeline](https://github.com/OxyTeam/WIki/tree/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/3.png)
+![MonoGame Pipeline](https://github.com/OxyTeam/WIki/raw/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/3.png)
 
 Чтобы было удобнее, замените в свойствах Content (снизу слева) свойство OutputDit на `../Content`. Это позволит компилировать ваш контент в ту же папку.
 
@@ -126,7 +126,7 @@ Oxy.Events.Global.StartListening("draw", onDraw)
 
 Сохраните и запустите проект. Если вы все сделали правильно, то вы увидите следующее:
 
-![Hello, World!](https://github.com/OxyTeam/WIki/tree/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/4.png)
+![Hello, World!](https://github.com/OxyTeam/WIki/raw/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Screenshots/4.png)
 
 Отлично! Теперь мы видим картинку, которая расположена в координатах 50 50 относительно левого верхнего угла окна. Теперь давайте разберем код:
 
@@ -231,7 +231,7 @@ Oxy.Events.Global.StartListening("update", onUpdate)
 
 ---
 
-Многим этот урок покажется излишне сложным, ведь мы производили начальную настройку всего проекта. В будущем вместе с OxyPlayground будет поставлятся специальная утилита для генерации проектов, а пока мы будем основываться в дальнейших статьях именно на это шаблоне. Исходный код урока вы можете найти **[тут](https://github.com/OxyTeam/WIki/tree/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Sources)**.
+Многим этот урок покажется излишне сложным, ведь мы производили начальную настройку всего проекта. В будущем вместе с OxyPlayground будет поставлятся специальная утилита для генерации проектов, а пока мы будем основываться в дальнейших статьях именно на это шаблоне. Исходный код урока вы можете найти **[тут](https://github.com/OxyTeam/WIki/raw/master/Tutorials/oxyplayground-quick-start-for-building-prototypes/Sources)**.
 
 
 Успехов!
